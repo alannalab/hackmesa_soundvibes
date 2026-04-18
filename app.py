@@ -2,7 +2,7 @@ import streamlit as st
 import os
 import shutil
 
-from src.pipeline import run_pipeline
+from pipeline import run_pipeline
 # --- UI CONFIG ---
 st.set_page_config(page_title="SoundVibes AI", page_icon="🎬")
 st.title("🎬 SoundVibes: AI Audio Generator")
