@@ -79,7 +79,7 @@ print("Script started")
 
 import os
 from moviepy import VideoFileClip, AudioFileClip, CompositeAudioClip
-from sound_mapping import map_sounds
+from src.sound_mapping import map_sounds
 
 def merge_video_audio(video_path, segments, audio_map, output_path="output/final_output_v2.mp4"):
     print("Loading video...")
