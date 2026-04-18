@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+
+temp/*
+!temp/.gitkeep
+
+output/*
+!output/.gitkeep
+
+segments/
+audio/
+clip_*.mp4
+*.log
