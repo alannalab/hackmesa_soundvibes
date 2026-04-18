@@ -1,4 +1,6 @@
 #merge
+import os
+from moviepy import VideoFileClip, AudioFileClip, CompositeAudioClip
 """print("Script started")
 
 from moviepy import VideoFileClip, AudioFileClip, CompositeAudioClip
