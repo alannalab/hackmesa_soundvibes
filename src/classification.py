@@ -7,7 +7,7 @@ from moviepy import VideoFileClip
 from google import genai
 from google.genai import types
 
-API_KEY_GEMINI = "AIzaSyCr9bgWjKw68gIc0Kz-srOcWImFqEFSNE8"
+API_KEY_GEMINI = "AIzaSyArqiRlStZwK1pBxE3N9li9E9JTGdi9koU"
 client = genai.Client(api_key=API_KEY_GEMINI)
 
 #classify segments
