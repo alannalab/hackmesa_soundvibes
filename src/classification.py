@@ -1,4 +1,12 @@
 #classification
+import os
+import json
+import re
+import moviepy
+from moviepy import VideoFileClip
+from google import genai
+from google.genai import types
+
 API_KEY_GEMINI = "AIzaSyCr9bgWjKw68gIc0Kz-srOcWImFqEFSNE8"
 client = genai.Client(api_key=API_KEY_GEMINI)
 
