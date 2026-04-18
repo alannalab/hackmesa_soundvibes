@@ -1,6 +1,6 @@
 import os
 
-from classification_mapping_merge import (
+from src import (
     segmentation,
     classification,
     sound_mapping,
