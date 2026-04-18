@@ -3,3 +3,4 @@ moviepy
 requests
 google-genai
 imageio-ffmpeg
+imageio
