@@ -1,0 +1,6 @@
+flask
+gunicorn
+moviepy
+requests
+google-genai
+imageio-ffmpeg
