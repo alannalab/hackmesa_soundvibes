@@ -137,18 +137,18 @@ def parse_json_response(text):
 
 
 #implement the results
-if __name__ == "__main__":
-    print("Starting pipeline...")
+# if __name__ == "__main__":
+#     print("Starting pipeline...")
 
 
-    # segments = [
-    #     {"segment_id": 1, "start": 0, "end": 2},
-    #     {"segment_id": 2, "start": 2, "end": 4}
-    # ]
+#     # segments = [
+#     #     {"segment_id": 1, "start": 0, "end": 2},
+#     #     {"segment_id": 2, "start": 2, "end": 4}
+#     # ]
 
 
-    result = classify_segments("sample_video.mp4", segments)
+#     result = classify_segments("sample_video.mp4", segments)
 
 
-    print("\nFINAL RESULT:")
-    print(json.dumps(result, indent=2))
+#     print("\nFINAL RESULT:")
+#     print(json.dumps(result, indent=2))
