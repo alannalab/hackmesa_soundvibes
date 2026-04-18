@@ -166,14 +166,14 @@ def merge_video_audio(video_path, segments, audio_map, output_path="output/final
 #     {"segment_id": 1, "sound_label": "footsteps"},
 # ]
 
-# Generate new audio from Step 3
-audio_map = map_sounds(classify_segments("sample_video.mp4", segments))
-print("Generated audio map:", audio_map)
+# # Generate new audio from Step 3
+# audio_map = map_sounds(classify_segments("sample_video.mp4", segments))
+# print("Generated audio map:", audio_map)
 
-# Optional: delete old output so you don't confuse files
-old_output = "output/final_output_v2.mp4"
-if os.path.exists(old_output):
-    os.remove(old_output)
-    print(f"Deleted old file: {old_output}")
+# # Optional: delete old output so you don't confuse files
+# old_output = "output/final_output_v2.mp4"
+# if os.path.exists(old_output):
+#     os.remove(old_output)
+#     print(f"Deleted old file: {old_output}")
 
-merge_video_audio("sample_video.mp4", segments, audio_map, output_path=old_output)
+# merge_video_audio("sample_video.mp4", segments, audio_map, output_path=old_output)
