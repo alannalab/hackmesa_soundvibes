@@ -1,10 +1,10 @@
 import os
 
 from classification_mapping_merge import (
-    segment_video,
-    classify_segments,
-    map_sounds,
-    merge_video_audio,
+    segmentation,
+    classification,
+    sound_mapping,
+    merge,
 )
 
 def run_pipeline(video_path, segment_length=2.0):
@@ -12,11 +12,11 @@ def run_pipeline(video_path, segment_length=2.0):
     os.makedirs("audio", exist_ok=True)
     os.makedirs("output", exist_ok=True)
 
-    segments = segment_video(video_path, segment_length=segment_length)
-    classifications = classify_segments(video_path, segments)
+    segments = segmentation(video_path, segment_length=segment_length)
+    classifications = classification(video_path, segments)
     audio_map = map_sounds(classifications)
 
     output_path = "output/final_result.mp4"
-    merge_video_audio(video_path, segments, audio_map, output_path=output_path)
+    merge(video_path, segments, audio_map, output_path=output_path)
 
     return output_path
