@@ -1,6 +1,8 @@
 import os
 import requests
 
+API_KEY_ELEVEN = os.environ["ELEVENLABS_API_KEY"]  # set in your environment, never in code
+
 label_to_prompt = {
     "door_closing": "realistic wooden door closing sound",
     "birds_chirping": "light birds chirping in a quiet morning",

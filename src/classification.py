@@ -7,7 +7,7 @@ from moviepy import VideoFileClip
 from google import genai
 from google.genai import types
 
-API_KEY_GEMINI = "AIzaSyC1O4mXKZhbfGPykksV8ASZMaBPB2DxgZk"
+API_KEY_GEMINI = os.environ["GEMINI_API_KEY"]  # set in your environment, never in code
 client = genai.Client(api_key=API_KEY_GEMINI)
 
 #classify segments
