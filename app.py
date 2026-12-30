@@ -3,12 +3,12 @@ import os
 import shutil
 
 from pipeline import run_pipeline
-# --- UI CONFIG ---
+# UI config
 st.set_page_config(page_title="Onama", page_icon="🎬")
 st.title("🎬 Onama: AI Audio Generator")
 st.markdown("Upload a video and let AI generate a matching soundscape.")
 
-# --- HELPERS ---
+# Helpers
 def cleanup_dirs():
     """Removes old processing folders to save space on Railway."""
     for folder in ["segments", "audio", "output", "uploads", "temp"]:
@@ -16,7 +16,7 @@ def cleanup_dirs():
             shutil.rmtree(folder)
         os.makedirs(folder, exist_ok=True)
 
-# --- SIDEBAR / SETTINGS ---
+# Sidebar / Settings
 with st.sidebar:
     st.header("Settings")
     seg_length = st.slider("Segment Length (seconds)", 1.0, 5.0, 2.0)
@@ -24,7 +24,7 @@ with st.sidebar:
         cleanup_dirs()
         st.success("Cleaned up!")
 
-# --- MAIN INTERFACE ---
+# Main interface
 uploaded_file = st.file_uploader("Choose a video file...", type=["mp4", "mov", "avi"])
 
 if uploaded_file is not None:
