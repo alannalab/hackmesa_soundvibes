@@ -1,5 +1,6 @@
 # Onama: AI Foley Artist
 **Project for HACKMESA 2.0 (24-hour hackathon, 35 teams), April 2026**
+
 **Awards: Best Use of ElevenLabs**
 
 Onama turns a silent video into one with a matching soundscape. Upload a clip, and Onama watches it, figures out what should be heard in each moment, generates those sounds with AI, and syncs them back onto the video.
