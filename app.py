@@ -40,7 +40,7 @@ if uploaded_file is not None:
         with st.status("Processing... this may take a minute.", expanded=True) as status:
             try:
                 st.write("Running full pipeline...")
-                final_output = run_pipeline(video_input_path)
+                final_output = run_pipeline(video_input_path, segment_length=seg_length)
 
                 status.update(label="Process Complete!", state="complete")
 
