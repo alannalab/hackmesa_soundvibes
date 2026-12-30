@@ -1,4 +1,4 @@
-#classification
+# Classification
 import os
 import json
 import re
@@ -10,7 +10,7 @@ from google.genai import types
 API_KEY_GEMINI = os.environ["GEMINI_API_KEY"]  # set in your environment, never in code
 client = genai.Client(api_key=API_KEY_GEMINI)
 
-#classify segments
+# Classify segments
 def classify_segments(video_path, segments):
     classified_segments = []
 
@@ -24,7 +24,7 @@ def classify_segments(video_path, segments):
             print(f"Processing segment {segment['segment_id']}...")
 
 
-            # Extract clip WITHOUT reopening video
+            # Extract clip wihtout reopening video
             clip = video.subclipped(segment["start"], segment["end"])
 
 
@@ -65,7 +65,7 @@ def classify_segments(video_path, segments):
     return classified_segments
 
 
-#CLASSIFY EACH SEGMENT WITH GEMINI
+# Classify each segment with Gemini
 def classify_w_gemini(clip_path):
     prompt = """
 Analyze this short video clip.
@@ -112,7 +112,7 @@ Return STRICT JSON ONLY:
 
 
 
-#parse json
+# Parse json
 def parse_json_response(text):
     try:
         return json.loads(text)
@@ -132,23 +132,3 @@ def parse_json_response(text):
         "summary": "could not parse",
         "sound_label": "unknown"
     }
-
-
-
-
-#implement the results
-# if __name__ == "__main__":
-#     print("Starting pipeline...")
-
-
-#     # segments = [
-#     #     {"segment_id": 1, "start": 0, "end": 2},
-#     #     {"segment_id": 2, "start": 2, "end": 4}
-#     # ]
-
-
-#     result = classify_segments("sample_video.mp4", segments)
-
-
-#     print("\nFINAL RESULT:")
-#     print(json.dumps(result, indent=2))
